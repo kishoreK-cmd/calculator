@@ -69,7 +69,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## OUTPUT
 
-
+![alt text](<Screenshot 2026-12-19 000215.png>)
+![alt text](<Screenshot 2026-12-19 000222.png>)
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/e72f0472-8d75-41e8-8d3e-d7635d476a0d" />
 
 
